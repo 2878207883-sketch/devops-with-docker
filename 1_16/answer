@@ -1,0 +1,3 @@
+https://devops-docker-1-13.onrender.com/ping
+
+The containerized Exercise 1.13 Go backend is deployed to the Render.com free tier. Render built the container image from 1_13/Dockerfile in the repository 2878207883-sketch/devops-with-docker, using branch main and root directory 1_13 with the Docker runtime, and the container runs the compiled server binary. The application listens for the PORT environment variable that Render provides. A GET request to /ping at this link returns HTTP 200 and the body pong, so the deployed server works.
